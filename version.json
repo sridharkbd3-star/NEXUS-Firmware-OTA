@@ -1,10 +1,11 @@
+
 {
     "device": "NEXUS",
     "chip": "esp32s3",
     "update_available": true,
-    "version": "1.1.0",
-    "firmware_url": "https://raw.githubusercontent.com/sridharkbd3-star/NEXUS-Firmware-OTA/refs/heads/main/firmware/NEXUS_V1.1.0_FIXED.bin",
-    "size": 3091888,
-    "sha256": "a5ad5f5badfdc6ed1364a8afd5b31aad81c57cdd3553f76c540533649e8fb03a",
-    "release_notes": "Improved OTA connectivity, automatic retries and Wi-Fi power management."
+    "version": "1.2.0",
+    "firmware_url": "https://raw.githubusercontent.com/sridharkbd3-star/NEXUS-Firmware-OTA/refs/heads/main/firmware/NEXUS_V1.2.0.bin",
+    "size": 3149824,
+    "sha256": "148e246bb2b65977179675a1434efdb70df91b211e627d233064ea504c8956a0",
+    "release_notes": "Added BLE OTA updates, secure Bluetooth pairing, touchscreen authorization, RSA-3072 firmware verification and improved OTA resource management."
 }
