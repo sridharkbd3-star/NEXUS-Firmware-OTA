@@ -1,10 +1,10 @@
 {
     "device": "NEXUS",
     "chip": "esp32s3",
-    "update_available": false,
-    "version": "1.0.0",
-    "firmware_url": "",
-    "size": 0,
-    "sha256": "",
-    "release_notes": "No firmware update published yet."
+    "update_available": true,
+    "version": "1.1.0",
+    "firmware_url": "https://raw.githubusercontent.com/sridharkbd3-star/NEXUS-Firmware-OTA/refs/heads/main/firmware/NEXUS_V1.1.0.bin",
+    "size": 3089936,
+    "sha256": "27ed2a839b93b1e43a0b7bd1b13dbe634916581861e57ffa253da43f7020a85d",
+    "release_notes": "First NEXUS wireless OTA firmware update."
 }
