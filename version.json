@@ -1,11 +1,10 @@
-
 {
     "device": "NEXUS",
     "chip": "esp32s3",
     "update_available": true,
-    "version": "1.2.1",
-    "firmware_url": "https://raw.githubusercontent.com/sridharkbd3-star/NEXUS-Firmware-OTA/refs/heads/main/firmware/NEXUS_V1.2.1.bin",
+    "version": "1.2.3",
+    "firmware_url": "https://raw.githubusercontent.com/sridharkbd3-star/NEXUS-Firmware-OTA/refs/heads/main/firmware/NEXUS_V1.2.3.bin",
     "size": 3149824,
-    "sha256": "59f42581702234468e85eefd995ad5f038e435cf35e16296d6588f1c872f943f",
-    "release_notes": "Diagnostic release with detailed BLE pairing, numeric comparison, authentication and encryption event logging."
+    "sha256": "dce21fef058c11195b04b0f4a0cb160ecc692b04bc770eefd4cc04901265be6e",
+    "release_notes": "Experimental buffered BLE OTA with eight-packet transfer window, abort confirmation protection and cancellation diagnostics."
 }
