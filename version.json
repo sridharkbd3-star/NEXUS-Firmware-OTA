@@ -1,0 +1,10 @@
+{
+    "device": "NEXUS",
+    "chip": "esp32s3",
+    "update_available": false,
+    "version": "1.0.0",
+    "firmware_url": "",
+    "size": 0,
+    "sha256": "",
+    "release_notes": "No firmware update published yet."
+}
